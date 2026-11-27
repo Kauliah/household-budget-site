@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lentera Household Budget — the Marlowe household</title>
+<meta name="description" content="Lentera Household Budget: a working budget site for the Marlowe household — monthly planner, savings goals, debt payoff, spending breakdown, transactions and a money guide, all with real figures.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<noscript><p class="noscript-note">Lentera Household Budget needs JavaScript turned on: every tool on this site — the planner, goals, debt calculator and ledger — runs in your browser.</p></noscript>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">◐</span>
+      <span class="brand-text"><strong>Lentera</strong> Household Budget</span>
+    </a>
+    <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu ☰</button>
+    <nav id="nav" class="nav" aria-label="Main navigation"></nav>
+  </div>
+</header>
+<main id="view" class="view"></main>
+<footer class="site-footer">
+  <p>Lentera Household Budget — a sample site for the Marlowe household, built to show how a family budget works. Figures are a worked example; edit anything and it is saved in this browser.</p>
+  <p><button type="button" id="resetData" class="btn btn-ghost">Reset sample data</button></p>
+  <p class="muted">No account, no network: everything on this site runs from its own files.</p>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
